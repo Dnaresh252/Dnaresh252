@@ -2,14 +2,13 @@
 <h3 align="center">Applied AI Engineer · I build LLM, RAG and computer-vision systems and ship them to real users</h3>
 
 <p align="center">
-  📍 Hyderabad, India &nbsp;·&nbsp; 🌍 Remote, overlapping US/EU hours &nbsp;·&nbsp; 🚀 Founder of <a href="https://picokay.com">PicOkay</a>
+  📍 Hyderabad, India &nbsp;·&nbsp; 🌍 Remote, overlapping US/EU hours &nbsp;·&nbsp; 🚀 Built <a href="https://picokay.com">PicOkay</a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/naresh-ai-ml/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:dantinanaresh7432@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://picokay.com"><img src="https://img.shields.io/badge/PicOkay-Live%20Product-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PicOkay"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20AI%20Roles-22C55E?style=for-the-badge" alt="Open to remote AI roles"/>
 </p>
 
 ---
@@ -20,22 +19,22 @@
 |---|---|
 | 🔎 **Production RAG** | AI assistant over **200,000+** bank-auction property listings · Qdrant + OpenAI with metadata-filtered retrieval |
 | 🎯 **ML in production** | Premium-property classifier at **87%** accuracy · multi-class BHK-type model at **81%** |
-| 📸 **Solo-founded SaaS** | **PicOkay**: **215** official photo rules researched from **354** government and exam sources |
+| 📸 **Solo-built SaaS** | **PicOkay**: **215** official photo rules researched from **354** government and exam sources |
 | 🌎 **Remote delivery** | **4.9/5** freelance engineer for startup clients in the US and the Bahamas, with repeat business |
 
 ---
 
-## 🛠️ What I'm working on
+## 🛠️ What I work on
 
-- 🏢 **AI/ML Engineer @ [Hecta PropTech](https://hecta.co)**: RAG assistant, property classifiers, and the pipeline that turns daily newspaper auction notices into structured listings, all shipped to production through REST APIs.
-- 📸 **Founder @ [PicOkay](https://picokay.com)**: a computer-vision SaaS that turns any phone photo into an accepted passport, visa, ID or exam photo.
-- 🏌️ **Freelance**: backend and AI pipelines for an AI golf-coaching platform used by a US client.
+- 🏢 **AI/ML Engineer Intern (GenAI) @ [Hecta PropTech](https://hecta.co)**: RAG assistant, property classifiers, and the pipeline that turns daily newspaper auction notices into structured listings, all shipped to production through REST APIs.
+- 📸 **[PicOkay](https://picokay.com)** (project): a computer-vision SaaS that turns any phone photo into an accepted passport, visa, ID or exam photo.
+- 🏌️ **Freelance (May–Sep 2026)**: backend and AI pipelines for an AI golf-coaching platform for a US client.
 
 ---
 
 ## 🌟 Featured work
 
-### 📸 [PicOkay](https://picokay.com) · Founder & Solo Engineer
+### 📸 [PicOkay](https://picokay.com) · Built solo
 Computer-vision SaaS for passport, visa, ID and exam photos. Built alone, from rules research to payments.
 - Rules engine covering **215 official rules**: 154 passports, 20 visas, 8 ID documents, 24 exams, 9 marketplaces
 - Image pipeline: auto-crop, face alignment, background replacement only where the official rule allows edits, export at exact pixel and KB targets
@@ -113,5 +112,5 @@ AI-powered Excel data-cleaning SaaS platform.
 ---
 
 <p align="center">
-  <b>Hiring for remote AI / ML or backend work?</b> Let's talk: <a href="mailto:dantinanaresh7432@gmail.com">dantinanaresh7432@gmail.com</a>
+  <b>Want to talk AI, RAG or ML systems?</b> Reach me at <a href="mailto:dantinanaresh7432@gmail.com">dantinanaresh7432@gmail.com</a>
 </p>
