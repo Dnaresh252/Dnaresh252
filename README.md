@@ -19,6 +19,8 @@
 |---|---|
 | 🔎 **Production RAG** | AI assistant over **200,000+** bank-auction property listings · Qdrant + OpenAI with metadata-filtered retrieval |
 | 🎯 **ML in production** | Premium-property classifier at **87%** accuracy · multi-class BHK-type model at **81%** |
+| ⚡ **27x faster pipeline** | Image classifier trained on **13,000** newspaper pages (**97%** accuracy) cut processing from **20 min to 45 s** per PDF |
+| 🔧 **Open source** | Merged fixes in **TensorPass AI Connect** (LLM SDK) and **Dreamshift** (AI agents platform) |
 | 📸 **Solo-built SaaS** | **PicOkay**: **215** official photo rules researched from **354** government and exam sources |
 | 🌎 **Remote delivery** | **4.9/5** freelance engineer for startup clients in the US and the Bahamas, with repeat business |
 
@@ -31,6 +33,14 @@
 - 🏌️ **Freelance (May–Sep 2026)**: backend and AI pipelines for an AI golf-coaching platform for a US client.
 
 ---
+
+## 🔧 Open source
+
+I find, report and fix real bugs in open-source AI projects. Every fix ships with a test that fails before the change and passes after it.
+
+- **[TensorPass AI Connect](https://github.com/tensorpass/aiconnect)** (TypeScript LLM SDK): [PR #35](https://github.com/tensorpass/aiconnect/pull/35), merged. Tool-call arguments that were valid JSON but not an object (`null`, arrays, numbers) now return a 400 instead of reaching the tool loop.
+- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift)** (background AI agents platform): [PR #6256](https://github.com/dreamshiftdev/dreamshift/pull/6256), merged by the co-founder. Fixed ids that dropped the Azerbaijani schwa (*Aliyev* became *liyev*).
+- **[StaysUp AgentBus](https://github.com/StaysUp/agentbus)** (Go gateway for coding agents): [PR #630](https://github.com/StaysUp/agentbus/pull/630), in review. Three API routes whose 500 reply was missing from the OpenAPI document.
 
 ## 🌟 Featured work
 
